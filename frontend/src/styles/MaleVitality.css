@@ -1,0 +1,634 @@
+/* VitaCore Male Vitality Page Styles - Following PGP Playbook */
+
+/* Foundation Colors */
+:root {
+  --bg-page: #FAFFEE;
+  --bg-card: #FAFAFF;
+  --bg-subtle: #EDEDFE;
+  --bg-section: #CACAFC;
+  --text-primary: #004534;
+  --text-secondary: #0C6951;
+  --text-light: #807979;
+  --border-light: #CACAFC;
+  --border-medium: #DDDDDD;
+  --border-strong: #B0B0B0;
+  --brand-primary: #D3FF62;
+  --brand-dark: #004534;
+  --brand-hover: #0C6951;
+  --spacing-xs: 8px;
+  --spacing-small: 16px;
+  --spacing-medium: 24px;
+  --spacing-large: 32px;
+  --spacing-xl: 48px;
+  --spacing-giant: 64px;
+}
+
+/* Base Layout */
+.male-vitality-page {
+  background: var(--bg-page);
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Header - Network Style */
+.network-header {
+  position: fixed;
+  top: 32px;
+  width: 100%;
+  z-index: 99999;
+  padding: 0 12px;
+}
+
+.nav-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: var(--brand-dark);
+  border-radius: 25px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 69, 52, 0.25);
+}
+
+.network-logo {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.network-logo:hover {
+  opacity: 0.9;
+}
+
+.network-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.network-nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.network-nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.mobile-nav {
+  display: none;
+}
+
+/* Buttons - Network Pill Style */
+.btn-primary {
+  border-radius: 25px;
+  padding: 14px 32px;
+  background: var(--brand-primary);
+  color: var(--brand-dark);
+  font-weight: 600;
+  min-height: 48px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--brand-primary);
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(211, 255, 98, 0.3);
+}
+
+.btn-secondary {
+  border-radius: 25px;
+  padding: 12px 30px;
+  background: transparent;
+  border: 2px solid var(--brand-dark);
+  color: var(--brand-dark);
+  font-weight: 600;
+  min-height: 48px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--brand-dark);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-cta {
+  border-radius: 33px;
+  padding: 18px 36px;
+  font-size: 18px;
+  font-weight: 700;
+  background: var(--brand-dark);
+  color: white;
+  min-height: 54px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-cta:hover {
+  background: var(--brand-hover);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 69, 52, 0.25);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: calc(100px + var(--spacing-giant)) var(--spacing-medium) var(--spacing-giant);
+  background: var(--bg-page);
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-giant);
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: clamp(3rem, 6.5vw, 5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-medium);
+}
+
+.hero-subtitle {
+  font-size: clamp(1.125rem, 2.5vw, 1.25rem);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-large);
+  line-height: 1.6;
+}
+
+.hero-cta {
+  display: flex;
+  gap: var(--spacing-small);
+  margin-bottom: var(--spacing-large);
+}
+
+.hero-trust-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-medium);
+}
+
+.trust-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+  box-shadow: 0 8px 24px rgba(0, 69, 52, 0.15);
+}
+
+.rounded-image {
+  border-radius: 32px;
+}
+
+/* Network Cards */
+.network-card {
+  background: var(--bg-card);
+  border-radius: 32px;
+  padding: var(--spacing-large);
+  box-shadow: 0 2px 8px rgba(0, 69, 52, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.network-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 69, 52, 0.25);
+}
+
+.network-card-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.network-card-content {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Sections */
+.benefits-section,
+.ingredients-section,
+.testimonials-section,
+.faq-section {
+  padding: var(--spacing-giant) var(--spacing-medium);
+}
+
+.product-benefits-section {
+  padding: var(--spacing-giant) var(--spacing-medium);
+  background: var(--bg-subtle);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: var(--spacing-medium);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.section-subtitle {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto var(--spacing-xl);
+  color: var(--text-secondary);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+/* Benefits Grid */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-large);
+  margin-top: var(--spacing-xl);
+}
+
+.feature-card-content {
+  text-align: center;
+  padding: var(--spacing-large);
+}
+
+.feature-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-subtle);
+  border-radius: 50%;
+  color: var(--brand-dark);
+}
+
+/* Product Benefits Layout */
+.product-benefits-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-giant);
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+  box-shadow: 0 8px 24px rgba(0, 69, 52, 0.15);
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-medium) 0;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-small);
+  margin-bottom: var(--spacing-small);
+}
+
+.benefit-check {
+  color: var(--brand-dark);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Ingredients Layout */
+.ingredients-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-giant);
+  align-items: center;
+  margin-top: var(--spacing-xl);
+}
+
+.ingredients-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+  box-shadow: 0 8px 24px rgba(0, 69, 52, 0.15);
+}
+
+.ingredients-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-small);
+}
+
+.ingredient-card {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-small);
+  padding: var(--spacing-small);
+  background: var(--bg-card);
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+.ingredient-card:hover {
+  transform: translateX(4px);
+}
+
+.ingredient-icon {
+  color: var(--brand-dark);
+  flex-shrink: 0;
+}
+
+/* Testimonials Grid */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-large);
+  margin-top: var(--spacing-xl);
+}
+
+.testimonial-card {
+  cursor: default;
+}
+
+.testimonial-content {
+  padding: var(--spacing-large);
+}
+
+.testimonial-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: var(--spacing-small);
+}
+
+.testimonial-text {
+  margin: var(--spacing-medium) 0;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.testimonial-author {
+  margin-top: var(--spacing-medium);
+  padding-top: var(--spacing-medium);
+  border-top: 1px solid var(--border-light);
+}
+
+/* FAQ Section */
+.faq-container {
+  max-width: 900px;
+  margin: var(--spacing-xl) auto 0;
+}
+
+.faq-accordion {
+  background: transparent;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border-radius: 16px;
+  margin-bottom: var(--spacing-small);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border: 1px solid var(--border-light);
+  transition: box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 69, 52, 0.15);
+}
+
+.faq-question {
+  padding: var(--spacing-small) 0;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-answer {
+  padding-top: var(--spacing-small);
+  color: var(--text-secondary);
+}
+
+/* CTA Section */
+.cta-section {
+  padding: var(--spacing-giant) var(--spacing-medium);
+  background: var(--bg-section);
+}
+
+.cta-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-medium);
+}
+
+.cta-content p {
+  margin-bottom: var(--spacing-large);
+  color: var(--text-secondary);
+}
+
+/* Footer */
+.footer {
+  background: var(--brand-dark);
+  color: white;
+  padding: var(--spacing-xl) var(--spacing-medium) var(--spacing-medium);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-large);
+  margin-bottom: var(--spacing-large);
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: white;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--brand-primary);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-medium);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-legal {
+  display: flex;
+  gap: var(--spacing-medium);
+}
+
+.footer-legal a {
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.2s ease;
+}
+
+.footer-legal a:hover {
+  color: var(--brand-primary);
+}
+
+/* Animations */
+.animated {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.animated.fadeIn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animated.delay-200ms {
+  transition-delay: 200ms;
+}
+
+.animated.delay-500ms {
+  transition-delay: 500ms;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero-container,
+  .product-benefits-layout,
+  .ingredients-layout {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-large);
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 781px) {
+  .network-header {
+    top: 0;
+    position: fixed;
+  }
+
+  .nav-wrapper {
+    border-radius: 0;
+    padding: 16px;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: var(--brand-dark);
+    padding: 16px;
+    border-radius: 0 0 16px 16px;
+  }
+
+  .hero-section {
+    padding: calc(80px + var(--spacing-large)) var(--spacing-small) var(--spacing-large);
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+
+  .hero-trust-badges {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .benefits-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--spacing-small);
+    text-align: center;
+  }
+
+  .footer-legal {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
